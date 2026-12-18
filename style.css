@@ -203,4 +203,26 @@ img {
 .my-pic img {
   width: 420px;
   height: 279px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.my-pic {
+  max-width: 100%;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .upper-middle {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .my-pic,
+  .my-pic img {
+    width: 100%;
+    height: auto;
+  }
 }
