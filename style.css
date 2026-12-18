@@ -12,12 +12,11 @@ body {
     "Open Sans",
     "Helvetica Neue",
     sans-serif;
-  font-size: smaller;
+  font-size: 20px;
 }
 
 .cards {
   display: flex;
-  max-width: 800px;
   gap: 20px;
   padding-top: 10px;
 }
@@ -58,7 +57,7 @@ button {
 .left-u-m button {
   border: none;
   padding: 8px 18px;
-  font-size: 12px;
+  font-size: 20px;
   font-weight: 600;
   white-space: nowrap;
   cursor: pointer;
@@ -67,7 +66,7 @@ button {
   display: flex;
   justify-content: space-between;
   align-content: center;
-  padding: 10px;
+  padding-top: 10px;
 }
 
 .left-u-m {
@@ -127,7 +126,7 @@ img {
 }
 
 .text {
-  font-size: x-small;
+  font-size: small;
   text-align: center;
 }
 
@@ -136,7 +135,7 @@ img {
   border-radius: 6px;
   color: white;
   display: flex;
-  font-size: xx-small;
+  font-size: 15px;
   justify-content: space-between;
   align-items: center;
   margin: 10px;
@@ -170,7 +169,7 @@ img {
   border: none;
   border-radius: 6px;
   padding: 8px 18px;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 600;
   white-space: nowrap;
   cursor: pointer;
@@ -180,9 +179,10 @@ img {
 .upper-middle,
 .footer,
 .quote-text,
-.end-text {
-  max-width: 600px;
-  margin: auto;
+.end-text,
+.cards {
+  max-width: 1000px;
+  margin: 0 auto;
 }
 
 .end {
@@ -199,4 +199,8 @@ img {
 .top-left a {
   text-decoration: none;
   color: rgb(60, 166, 186);
+}
+.my-pic img {
+  width: 420px;
+  height: 279px;
 }
