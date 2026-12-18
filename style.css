@@ -41,9 +41,6 @@ body {
   justify-content: space-between;
   border-bottom: 1px solid rgb(41, 50, 65);
   padding-bottom: 10px;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
 }
 
 .right-links {
@@ -228,29 +225,4 @@ img {
     width: 100%;
     height: auto;
   }
-}
-
-@media (max-width: 768px) {
-  .starter {
-    flex-direction: column;
-    align-items: flex-start; /* or center if you prefer a centered header feel bad but kinda did this part with ai*/
-    gap: 10px;
-  }
-
-  .right-links {
-    flex-wrap: wrap;
-    gap: 14px;
-  }
-
-  .header {
-    white-space: normal; /* prevents long brand names from pushing right */
-  }
-}
-
-.top-left,
-.right-links {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-width: 0;
 }
